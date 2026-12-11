@@ -2,7 +2,7 @@
 
 [Vikunja](https://vikunja.io/) is the open-source to-do and project manager: organize tasks in projects with list, kanban, Gantt, table and calendar views, subtasks, labels, reminders, attachments, CalDAV sync and a full REST API — a self-hosted alternative to Todoist, Trello and Microsoft To Do. This template deploys the official Vikunja v2.8.0 binary (pinned by digest) as a single service with SQLite storage on a persistent volume, registration closed, and an admin account seeded at deploy time.
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/vikunja?utm_campaign=vikunja)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/vikunja-1?utm_campaign=vikunja)
 
 ![Vikunja kanban view](assets/vikunja-screenshot.png)
 

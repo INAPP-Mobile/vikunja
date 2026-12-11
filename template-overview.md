@@ -1,6 +1,6 @@
 # Deploy and Host
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/vikunja?utm_campaign=vikunja)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/vikunja-1?utm_campaign=vikunja)
 
 ![Vikunja kanban view](https://raw.githubusercontent.com/INAPP-Mobile/vikunja/main/assets/vikunja-screenshot.png)
 
